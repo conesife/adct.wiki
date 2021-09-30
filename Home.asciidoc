@@ -1,15 +1,15 @@
 :hardbreaks:
 
-# Welcome to the adct wiki!
+= Welcome to the adct wiki!
 -------------------------
 
-### Thinker Board 제품
+=== Thinker Board 제품
 
 여러 제품 중 "Thinker Board 2S" ( 2아닌 2S )
 https://tinker-board.asus.com/product/tinker-board-2s.html
 wpvna
 
-#### 공식 github
+=== 공식 github
 https://github.com/TinkerBoard
 
 
