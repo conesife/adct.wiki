@@ -1,3 +1,4 @@
+:hardbreaks:
 
 Welcome to the adct wiki!
 -------------------------
