@@ -17,6 +17,4 @@ https://github.com/TinkerBoard
 === 관련 링크
 
 Thinker Board Wiki #1 : https://tinkerboarding.co.uk/wiki/index.php/Software
-
-UART관련 설정
-https://tinkerboarding.co.uk/forum/thread-2372.html
+UART관련 설정: https://tinkerboarding.co.uk/forum/thread-2372.html
