@@ -12,6 +12,7 @@ ASUS Test image download link: https://tinker-board.asus.com/download-list.html?
 ASUS forum(내용이 거의 없음): https://tinker-board.asus.com/forum/
 Thinker Board 2 - Android10: https://github.com/TinkerBoard2-Android
 Thinker Board 2 - Android7: https://github.com/TinkerBoard/android-7.1.2_kernel
+
 === 관련 링크
 
 Thinker Board Wiki #1 : https://tinkerboarding.co.uk/wiki/index.php/Software
