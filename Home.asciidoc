@@ -5,14 +5,11 @@
 
 == ASUS
 
-=== 제품명: Thinker Board 2S
+=== 제품명: Thinker Board 2S (2아닌 2S)
 
-여러 제품 중 "Thinker Board 2S" ( 2아닌 2S )
-https://tinker-board.asus.com/product/tinker-board-2s.html
-wpvna
-
-=== ASUS 공식 github
-https://github.com/TinkerBoard
+"Thinker Board 2S": https://tinker-board.asus.com/product/tinker-board-2s.html
+ASUS 공식 github: https://github.com/TinkerBoard
+ASUS Test image download link: https://tinker-board.asus.com/download-list.html?product=tinker-board-2s
 
 === 관련 링크
 
