@@ -11,15 +11,12 @@
 https://tinker-board.asus.com/product/tinker-board-2s.html
 wpvna
 
-=== 공식 github
+=== ASUS 공식 github
 https://github.com/TinkerBoard
 
+=== 관련 링크
 
-### 관련 링크
+Thinker Board Wiki #1 : https://tinkerboarding.co.uk/wiki/index.php/Software
 
-Thinker Board Wiki #1
-
-https://tinkerboarding.co.uk/wiki/index.php/Software
-
-
+UART관련 설정
 https://tinkerboarding.co.uk/forum/thread-2372.html
