@@ -10,6 +10,7 @@
 "Thinker Board 2S": https://tinker-board.asus.com/product/tinker-board-2s.html
 ASUS 공식 github: https://github.com/TinkerBoard
 ASUS Test image download link: https://tinker-board.asus.com/download-list.html?product=tinker-board-2s
+Thinker Board 2 - Android : https://github.com/TinkerBoard2-Android
 
 === 관련 링크
 
