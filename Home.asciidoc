@@ -1,6 +1,6 @@
 :hardbreaks:
 
-= Welcome to the adct wiki!
+= ADCT
 -------------------------
 
 == ASUS
