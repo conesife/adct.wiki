@@ -19,3 +19,6 @@ Thinker Board Wiki #1 : https://tinkerboarding.co.uk/wiki/index.php/Software
 Rockchip linux: https://github.com/rockchip-linux
 
 UART관련 설정: https://tinkerboarding.co.uk/forum/thread-2372.html
+gpiomem: https://tinkerboarding.co.uk/forum/archive/index.php/thread-3122.html
+
+
